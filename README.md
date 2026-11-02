@@ -1,9 +1,11 @@
 # Hey, I'm Hassam 👋 
-(my actual github [hassam-01](https://github.com/hassam-01) is suspended for now, visit it if you land here maybe it is re-activated)
+(my actual github [hassam-01](https://github.com/hassam-01) was suspend for no obvious reasons, visit it if you land here maybe it is re-activated)
 
 **I build backend systems and like figuring out what happens when they fail.**
 
 I'm a Computer Science student at **NUST** and a backend/cloud engineer interested in **distributed systems, reliability, cloud-native security, and ML infrastructure**. I enjoy the parts of software engineering that don't fit neatly into a demo: concurrent requests, partial failures, retries, and making things observable enough to debug.
+
+[**Portfolio Site**](https://hassam-ali.vercel.app) 
 
 ### 🔬 What I'm exploring
 
