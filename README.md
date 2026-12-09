@@ -1,11 +1,10 @@
-# Hey, I'm Hassam 👋 
-(my actual github [hassam-01](https://github.com/hassam-01) was suspend for no obvious reasons, visit it if you land here maybe it is re-activated)
+# Hey, I'm Hassam 👋 (old account [hassam-01](https://github.com/hassam-01))
 
 **I build backend systems and like figuring out what happens when they fail.**
 
 I'm a Computer Science student at **NUST** and a backend/cloud engineer interested in **distributed systems, reliability, cloud-native security, and ML infrastructure**. I enjoy the parts of software engineering that don't fit neatly into a demo: concurrent requests, partial failures, retries, and making things observable enough to debug.
 
-[**Portfolio Site**](https://hassam-ali.vercel.app) 
+[**Portfolio Site**](https://hassamali.talkbackend.com) 
 
 ### 🔬 What I'm exploring
 
@@ -14,7 +13,7 @@ I'm a Computer Science student at **NUST** and a backend/cloud engineer interest
 
 ### 🛠️ Things I've been building
 
-- **[Khor](https://gokhor.com)** — A travel-booking platform for northern Pakistan. Behind the booking flow are background workers, a **PostgreSQL transactional outbox**, retries, idempotency, and crash recovery. I also built a WhatsApp assistant for hotel operators.
+- **[Khor](https://gokhor.talkbackend.com)** — A travel-booking platform for northern Pakistan. Behind the booking flow are background workers, a **PostgreSQL transactional outbox**, retries, idempotency, and crash recovery. I also built a WhatsApp assistant for hotel operators.
 - **Production backend systems** — At **Kheylo** and in other engineering work, I've dealt with booking and payment consistency, concurrent database updates, external API integrations, and cloud deployments. The interesting part is usually what happens *after* an API call goes wrong.
 - **[TalkBackend](https://www.instagram.com/talkbackend/)** — I make bite-sized visual explanations of backend and systems concepts, sharing what I learn along the way.
 
